@@ -18,6 +18,11 @@ dist/
 
 # Environment variables / secrets
 .env
+.env.*
+!.env.example
+
+# Runtime uploads
+uploads/
 
 # Generated artifacts (re-created on each run)
 artifacts/autogen/*.json
